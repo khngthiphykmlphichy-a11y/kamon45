@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ระบบปฏิทินกิจกรรม วิทยาลัยเทคนิคนางรอง</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container narrow">
+    <h1>🎓 วิทยาลัยเทคนิคนางรอง</h1><h2>ระบบปฏิทินกิจกรรม</h2>
+    <section class="panel">
+      <div class="tabs"><button id="showLogin" class="active">เข้าสู่ระบบ</button><button id="showRegister">สมัครสมาชิก</button></div>
+      <form id="loginForm">
+        <label>อีเมล<input id="loginEmail" type="email" required></label>
+        <label>รหัสผ่าน<input id="loginPassword" type="password" required></label>
+        <button class="primary" type="submit">เข้าสู่ระบบ</button>
+        <p><a href="forgot-password.html">ลืมรหัสผ่าน?</a></p>
+      </form>
+      <form id="registerForm" class="hidden">
+        <label>รหัสนักศึกษา<input id="studentCode" required></label>
+        <label>ชื่อ-นามสกุล<input id="fullName" required></label>
+        <label>แผนกวิชา<input id="department" required></label>
+        <label>อีเมล<input id="registerEmail" type="email" required></label>
+        <label>รหัสผ่าน (อย่างน้อย 6 ตัว)<input id="registerPassword" type="password" minlength="6" required></label>
+        <button class="primary" type="submit">สมัครสมาชิก</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body></html>

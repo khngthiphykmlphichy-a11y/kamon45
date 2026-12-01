@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ปฏิทินกิจกรรม</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="container">
+<header class="top"><div><h1>ปฏิทินกิจกรรมวิทยาลัยเทคนิคนางรอง</h1><p id="welcome"></p></div><button id="logout">ออกจากระบบ</button></header>
+<section class="panel">
+<div class="monthbar"><button id="prevMonth">ก่อนหน้า</button><h2 id="monthTitle"></h2><button id="nextMonth">ถัดไป</button></div>
+<div id="calendar" class="calendar"></div>
+</section>
+<section class="panel hidden" id="adminPanel"><h2>เพิ่มกิจกรรม (ผู้ดูแลระบบ)</h2>
+<form id="activityForm" class="formgrid">
+<input type="hidden" id="activityId">
+<label>ชื่อกิจกรรม<input id="activityName" required></label>
+<label>วันที่<input id="activityDate" type="date" required></label>
+<label>เวลา<input id="activityTime" type="time"></label>
+<label>สถานที่<input id="activityLocation"></label>
+<label class="wide">รายละเอียด<textarea id="activityDescription"></textarea></label>
+<div class="wide"><button class="primary" type="submit">บันทึกกิจกรรม</button> <button type="button" id="cancelEdit">ล้างข้อมูล</button></div>
+</form></section>
+<p id="message" role="status"></p>
+</main><script type="module" src="app.js"></script></body></html>
